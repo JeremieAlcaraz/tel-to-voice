@@ -1,0 +1,29 @@
+# Nix
+.nu_cache/
+.direnv/
+result
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.pbxproj
+xcuserdata/
+DerivedData/
+*.xccheckout
+*.moved-aside
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# App binaries
+*.app
+*.dSYM.zip
+*.dSYM
+
+# Swift
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+.build/
