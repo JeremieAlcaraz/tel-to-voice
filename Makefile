@@ -24,6 +24,10 @@ install:
 	@echo "📥 Installation dans /Applications..."
 	@rm -rf /Applications/TelToVoice.app
 	@cp -R TelToVoice.app /Applications/
+	@echo "🧹 Nettoyage du build local pour éviter les doublons..."
+	@rm -rf TelToVoice.app
+	@echo "🔄 Réenregistrement auprès de Launch Services..."
+	@/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f /Applications/TelToVoice.app
 	@echo "✅ Installé!"
 
 config:

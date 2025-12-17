@@ -17,7 +17,7 @@ DerivedData/
 .AppleDouble
 .LSOverride
 
-# App binaries
+# App binaries (important: ignore le build local pour éviter les doublons Launch Services)
 *.app
 *.dSYM.zip
 *.dSYM
